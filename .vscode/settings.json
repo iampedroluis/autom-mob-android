@@ -1,0 +1,32 @@
+{
+    "python.defaultInterpreter": "C:\\Users\\zevet\\OneDrive\\Escritorio\\ohpay-mobile-automation\\.venv\\Scripts\\python.exe",
+    "python.pythonPath": "C:\\Users\\zevet\\OneDrive\\Escritorio\\ohpay-mobile-automation\\.venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.analysis.extraPaths": [
+        "./src",
+        "./utils", 
+        "./tests"
+    ],
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": false,
+    "python.linting.flake8Enabled": false,
+    "python.formatting.provider": "black",
+    "files.associations": {
+        "*.feature": "gherkin"
+    },
+    "gherkin-autocomplete.featuresPath": "./tests/features/**/*.feature",
+    "python.analysis.include": [
+        "./src/**",
+        "./utils/**", 
+        "./tests/**"
+    ],
+    "python.analysis.exclude": [
+        "**/node_modules",
+        "**/__pycache__",
+        ".git",
+        ".venv/Lib/**"
+    ]
+}
